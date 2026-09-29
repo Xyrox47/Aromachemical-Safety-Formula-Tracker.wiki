@@ -2,6 +2,10 @@ Welcome to the Aromachemical-Safety-Formula-Tracker wiki!
 
 Managed by BinaryStar
 
-# Pages:
+# Informational Pages:
+
+### - 
+
+# Meeting Documentation:
 
 ### - 
