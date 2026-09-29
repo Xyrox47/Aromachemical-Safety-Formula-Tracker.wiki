@@ -4,8 +4,8 @@ Managed by BinaryStar
 
 # Informational Pages:
 
-### - 
+### - [BinaryStar Members & Meeting Avaliability](https://github.com/Xyrox47/Aromachemical-Safety-Formula-Tracker/wiki/BinaryStar-Members-&-Meeting-Avaliability)
 
 # Meeting Documentation:
 
-### - 
+### - [Meeting 2 Notes](https://github.com/Xyrox47/Aromachemical-Safety-Formula-Tracker/wiki/Meeting-2-Notes)
