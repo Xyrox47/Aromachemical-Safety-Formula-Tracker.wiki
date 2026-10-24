@@ -26,4 +26,6 @@ Managed by BinaryStar
 
 ### - [Third Client Meeting Notes](https://github.com/Xyrox47/Aromachemical-Safety-Formula-Tracker/wiki/Third-Client-Meeting-Notes)
 
-### - Meeting 8 Notes (tbd) 
+### - [Meeting 8 Notes](https://github.com/Xyrox47/Aromachemical-Safety-Formula-Tracker/wiki/Meeting-8-Notes) 
+
+### - Fourth Client Meeting Notes (tbd)
