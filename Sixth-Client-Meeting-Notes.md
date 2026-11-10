@@ -1,4 +1,4 @@
-November 5th, 2026 - 1:00 to 2:00 pm
+November 10th, 2026 - 1:00 to 2:00 pm
 
 Attendees: Grace Cochran, Sophia Watkins, Xander Drolet, Lindsey French
 
