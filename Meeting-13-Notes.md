@@ -11,5 +11,5 @@ Attendees: Grace Cochran, Alex N Hancock, Xander Drolet
 # Notes
 * Post-Confirmation email sent.
 * FragraGuard, ScentSpot, and AroMix, are our top three choices for now.
-  * Note: FragraGuard is the only name that doesn't exist as a brand already
+  * Note: FragraGuard is the only name that doesn't exist as a brand name already
 * Plan to meet at the next possible time when assignments show up.
