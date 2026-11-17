@@ -11,6 +11,6 @@ Attendees: Grace Cochran, Xander Drolet, Lindsey French
   * Start of Spring Semester: DEVELOPMENT STARTS
 
 # Notes
-* UIDD Reviewed
+* UIDD Reviewed and Signed
 * Got the go-ahead to remove prohibited fragrances from the IFRA Sheet
 * Client informed
