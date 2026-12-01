@@ -50,4 +50,4 @@ Managed by BinaryStar
 
 ### - [Meeting 15 Notes](https://github.com/Xyrox47/Aromachemical-Safety-Formula-Tracker/wiki/Meeting-15-Notes)
 
-### - Meeting 16 Notes (tbd)
+### - [Meeting 16 Notes](https://github.com/Xyrox47/Aromachemical-Safety-Formula-Tracker/wiki/Meeting-16-Notes)
